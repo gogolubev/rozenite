@@ -108,7 +108,7 @@ export const ResponseTab = ({
       );
     }
 
-    if (type.startsWith('application/json')) {
+    if (type.startsWith('application/json') || type.includes("+json")) {
       let bodyContent;
 
       try {

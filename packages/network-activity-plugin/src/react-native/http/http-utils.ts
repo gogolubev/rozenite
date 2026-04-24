@@ -129,7 +129,8 @@ export const getResponseBody = async (
 
     if (
       contentType.startsWith('text/') ||
-      contentType.startsWith('application/json')
+      contentType.startsWith('application/json') ||
+      contentType.includes("+json")
     ) {
       // It looks like a text blob, let's read it and forward it to the client.
       return new Promise((resolve) => {
